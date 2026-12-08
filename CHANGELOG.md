@@ -3,6 +3,11 @@
 Images are attached to the [GitHub Releases](https://github.com/NzLHD/uls03gw-firmware/releases). Flash the app-only
 `uls03gw_UA_<version>.bin` at **0x11000**; never write a full/QIO image.
 
+## Unreleased
+
+- The user manual has a new layout with art from the Wai dashboard (cover scene, icons), a contents page, a
+  clearer tank diagram, firmware 0.2.3 values and a troubleshooting row for watchdog restarts.
+
 ## 0.2.3
 
 Tested on hardware in USB and battery mode.

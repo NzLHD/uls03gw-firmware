@@ -4,7 +4,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 PAGE = open(sys.argv[1], 'rb').read()
 STATUS = {
-  "status": {"fw": "0.2.2", "mac": "10:5a:17:ab:cd:ef", "power": "battery", "rssi_last": -62,
+  "status": {"fw": "0.2.3", "mac": "10:5a:17:ab:cd:ef", "power": "battery", "rssi_last": -62,
              "distance_mm": 655, "depth_cm": 114, "level_pct": 73, "alarm": "normal", "temp_c": 21,
              "last_send": "ok", "last_error": None, "boot_count": 412},
   "config": {"install_height_cm": 180, "full_distance_cm": 25, "upper_alarm_pct": 90, "lower_alarm_pct": 20,
